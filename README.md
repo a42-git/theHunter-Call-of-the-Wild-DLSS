@@ -7,7 +7,7 @@ You can also run [OptiScaler](https://github.com/cdozdil/OptiScaler) on top of t
 > **Made for single player.** The mod never touches save files. The game has no anti-cheat, but online use is entirely at your own risk.
 
 ## Features
-- **DLAA at native resolution** and **DLSS upscaling** with the game's FSR 1.0 settings (Quality / Balanced / Performance). DLSS picks up the render scale automatically.
+- **DLAA at native resolution** and **DLSS upscaling** with the game's FSR 1.0 settings (Ultra Quality/ Quality / Balanced / Performance). DLSS picks up the render scale automatically.
 - **Presets** J (default), E, F, K, L and M, switchable in game (see [Presets](#presets)).
 - **Sniper scope fix:** the cross-hair reticle doesn't smear, because it is drawn outside the DLAA/DLSS pass. Lens distortion and chromatic aberration are kept.
 - **Texture LOD bias** adjusted for the render scale, plus a small -0.15 bump for extra texture sharpness in native DLAA.
