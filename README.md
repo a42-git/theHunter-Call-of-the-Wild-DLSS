@@ -15,9 +15,8 @@ You can also run [OptiScaler](https://github.com/cdozdil/OptiScaler) on top of t
 - Uses the game's own exposure value, to keep original bloom effect.
 
 ## Requirements
-- Windows, 64-bit game (D3D11) and an NVIDIA RTX GPU with a recent driver.
+- Windows, the game itself and an NVIDIA RTX GPU. I test only Steam version, it should work on Epic Games too, but not tested yet.
 - Other GPUs are untested. They can probably use OptiScaler with FSR 2 or XeSS 2 instead, but I only tested on NVIDIA.
-- Steam overlay and RivaTuner can stay on. Both were on during testing.
 
 ## Install
 1. Get `nvngx_dlss.dll` from [NVIDIA/DLSS](https://github.com/NVIDIA/DLSS) (`lib/Windows_x86_64/rel/`).
