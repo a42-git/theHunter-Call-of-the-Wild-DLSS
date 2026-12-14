@@ -1,6 +1,6 @@
 # theHunter: Call of the Wild DLSS
 
-NVIDIA **DLSS / DLAA for theHunter: Call of the Wild** (theHunter: CotW for short) as a drop-in mod. The game has no DLSS of its own. This mod replaces its TAA with DLSS, and it also lets DLSS upscale when you use the game's FSR render-scale options.
+NVIDIA **DLSS / DLAA for theHunter: Call of the Wild** (theHunter: CotW for short) as a drop-in mod. The game has no DLSS of its own. This mod replaces its TAA with DLSS, and it also lets DLSS upscale when you use the game's FSR 1.0 render-scale options.
 
 You can also run [OptiScaler](https://github.com/cdozdil/OptiScaler) on top of this mod. It was tested and works but only with NVIDIA RTX GPU, so tests and feedback on that matter would be welcome.
 
