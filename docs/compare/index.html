@@ -44,7 +44,7 @@ for (const [sel,def] of [[$("selL"),0],[$("selR"),2]]) {
  ITEMS.forEach((it,i)=>{ if(it.group!==last){ og=document.createElement("optgroup"); og.label=it.group; sel.appendChild(og); last=it.group; } og.appendChild(new Option(it.label,i)); });
  sel.value=def;
 }
-const src = i => "img/" + ITEMS[i].path.split("/").map(encodeURIComponent).join("/");
+const src = i => ITEMS[i].path.split("/").map(encodeURIComponent).join("/");
 function load(){
  const l=+$("selL").value, r=+$("selR").value;
  imgL.src=src(l); imgR.src=src(r); $("tagL").textContent=ITEMS[l].label; $("tagR").textContent=ITEMS[r].label;
