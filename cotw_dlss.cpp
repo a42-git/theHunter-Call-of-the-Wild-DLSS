@@ -1,5 +1,5 @@
 // cotw_dlss - theHunter: Call of the Wild flat-screen DLSS/DLAA, loaded as an XINPUT9_1_0.dll proxy.
-// Replaces the engine's TAA resolve (found in Alex's RenderDoc capture, EID 32425) with NVIDIA DLSS (DLAA, in==out).
+// Replaces the engine's TAA resolve (found in RenderDoc capture, EID 32425) with NVIDIA DLSS (DLAA, in==out).
 // Config: cotw_dlss.ini beside this DLL.  Log: cotw_dlss\cotw_dlss.log in the same (game) folder.
 //
 // How it works (all verified against probe builds T/U and the RenderDoc capture):
