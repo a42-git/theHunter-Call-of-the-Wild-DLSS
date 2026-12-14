@@ -57,7 +57,7 @@ You can measure it yourself with `perf_log=1` in the ini.
 ## Image comparison
 Interactive slider with zoom and a drop-down to choose any two modes (DLAA, UltraQuality, Quality, Balanced, Performance):
 
-**[https://github.com/a42-git/theHunter-Call-of-the-Wild-DLSS/compare/](https://a42-git.github.io/theHunter-Call-of-the-Wild-DLSS/compare/)**
+**https://a42-git.github.io/theHunter-Call-of-the-Wild-DLSS/compare/**
 
 ## Build from source
 Requires Visual Studio (x64 Native Tools command prompt) and a clone of [NVIDIA/DLSS](https://github.com/NVIDIA/DLSS).
